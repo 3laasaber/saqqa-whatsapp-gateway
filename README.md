@@ -1,0 +1,3 @@
+# Saqqa WhatsApp Gateway
+
+Standalone gateway only; no POS data or credentials are included. Configure `WA_TOKEN` (unique 32+ character secret), `ALLOWED_ORIGINS` (authorized HTTPS origin), `AUTH_DIR`, and `TZ` as runtime variables. `/healthz` is public; `/status`, `/qr`, `/send`, and `/logout` require a bearer token. Use only for consented transactional messages. The Baileys integration is unofficial and account restrictions are possible. Render free web services may sleep or restart and have ephemeral files; a QR re-pair may be necessary. Daily reports still require the POS application to be running. Do not commit any WhatsApp session or secrets.
